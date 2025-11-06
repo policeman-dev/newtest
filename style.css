@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Super+Joyful&display=swap');
+
+body {
+  font-family: 'Super Joyful', cursive;
+  margin: 0;
+  padding: 0;
+  background-color: #b3e5fc;
+  color: #034f84;
+}
+
+/* Header */
+header {
+  background-color: #81d4fa;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+/* Login Page */
+.login-box {
+  background-color: #e1f5fe;
+  max-width: 350px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+}
+
+.login-box button {
+  background-color: #4fc3f7;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.login-box button:hover {
+  background-color: #0288d1;
+}
+
+/* Dashboard */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #034f84;
+  background-color: #b3e5fc;
+  padding: 10px 15px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #4fc3f7;
+  color: white;
+}
+
+.logout-btn {
+  background-color: #ef5350;
+  color: white;
+}
+
+.logout-btn:hover {
+  background-color: #c62828;
+}
+
+section {
+  padding: 30px;
+  text-align: center;
+}
+
+.social-links img {
+  width: 50px;
+  margin: 10px;
+  transition: transform 0.2s;
+}
+
+.social-links img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #81d4fa;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+}
